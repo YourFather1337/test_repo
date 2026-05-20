@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="page">
+  <h1>Каталог игр</h1>
+  <div class="grid">
+    {% for game in games %}
+    <div class="card">
+      <img src="{{ game.image }}" alt="{{ game.title }}">
+      <div class="card-body">
+        <h3>{{ game.title }}</h3>
+        <p class="genre">{{ game.genre }}</p>
+        <p class="price">{{ game.price }} ₽</p>
+        {% if user %}
+          <form method="post" action="/cart/add">
+            <input type="hidden" name="game_id" value="{{ game.id }}">
+            <button type="submit">В корзину</button>
+          </form>
+        {% else %}
+          <a href="/login" class="login-link">Войдите, чтобы купить</a>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

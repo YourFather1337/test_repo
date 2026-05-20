@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "title": "Cyberpunk 2077",
+    "genre": "RPG",
+    "price": 1999,
+    "image": "https://placehold.co/220x130/1a1a2e/e0e0e0?text=Cyberpunk+2077"
+  },
+  {
+    "id": 2,
+    "title": "Hollow Knight",
+    "genre": "Metroidvania",
+    "price": 349,
+    "image": "https://placehold.co/220x130/0d0d1a/c8a0f0?text=Hollow+Knight"
+  },
+  {
+    "id": 3,
+    "title": "Stardew Valley",
+    "genre": "Simulation",
+    "price": 419,
+    "image": "https://placehold.co/220x130/1a3a1a/90d090?text=Stardew+Valley"
+  },
+  {
+    "id": 4,
+    "title": "Elden Ring",
+    "genre": "Action RPG",
+    "price": 2999,
+    "image": "https://placehold.co/220x130/2a1a0a/d4a050?text=Elden+Ring"
+  },
+  {
+    "id": 5,
+    "title": "Hades",
+    "genre": "Roguelike",
+    "price": 649,
+    "image": "https://placehold.co/220x130/2a0a0a/e05050?text=Hades"
+  },
+  {
+    "id": 6,
+    "title": "The Witcher 3",
+    "genre": "RPG",
+    "price": 599,
+    "image": "https://placehold.co/220x130/0a1a2a/50a0d0?text=Witcher+3"
+  },
+  {
+    "id": 7,
+    "title": "Portal 2",
+    "genre": "Puzzle",
+    "price": 299,
+    "image": "https://placehold.co/220x130/0a2a2a/50d0d0?text=Portal+2"
+  },
+  {
+    "id": 8,
+    "title": "Red Dead Redemption 2",
+    "genre": "Action",
+    "price": 2499,
+    "image": "https://placehold.co/220x130/1a0a0a/c05030?text=RDR+2"
+  },
+  {
+    "id": 9,
+    "title": "Terraria",
+    "genre": "Sandbox",
+    "price": 249,
+    "image": "https://placehold.co/220x130/0a1a0a/70c040?text=Terraria"
+  },
+  {
+    "id": 10,
+    "title": "Disco Elysium",
+    "genre": "RPG",
+    "price": 799,
+    "image": "https://placehold.co/220x130/1a1a0a/d0c050?text=Disco+Elysium"
+  },
+  {
+    "id": 11,
+    "title": "Celeste",
+    "genre": "Platformer",
+    "price": 399,
+    "image": "https://placehold.co/220x130/0a0a2a/8080e0?text=Celeste"
+  },
+  {
+    "id": 12,
+    "title": "Deep Rock Galactic",
+    "genre": "Co-op Shooter",
+    "price": 699,
+    "image": "https://placehold.co/220x130/1a1000/d09020?text=Deep+Rock"
+  },
+  {
+    "id": 13,
+    "title": "Sekiro",
+    "genre": "Action RPG",
+    "price": 1999,
+    "image": "https://placehold.co/220x130/0a0a0a/e0e0e0?text=Sekiro"
+  },
+  {
+    "id": 14,
+    "title": "Factorio",
+    "genre": "Strategy",
+    "price": 1999,
+    "image": "https://placehold.co/220x130/101a10/609060?text=Factorio"
+  },
+  {
+    "id": 15,
+    "title": "Vampire Survivors",
+    "genre": "Roguelike",
+    "price": 199,
+    "image": "https://placehold.co/220x130/1a0a1a/c050c0?text=Vamp+Survivors"
+  }
+]
